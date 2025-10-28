@@ -1,0 +1,66 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px;
+  background: #f8f9fa;
+  color: #333;
+  flex-wrap: wrap;
+
+  .footer-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .footer-contact {
+      line-height: 1.6;
+
+      strong {
+        font-size: 1.2rem;
+        color: #4a7c89;
+      }
+    }
+
+    .footer-slogan {
+      font-style: italic;
+      color: #666;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 15px;
+
+      a {
+        color: #4a7c89;
+        transition: transform 0.2s ease;
+
+        &:hover {
+          transform: scale(1.2);
+          color: #2c4a52;
+        }
+      }
+    }
+
+    .footer-copy,
+    .footer-author {
+      font-size: 0.9rem;
+      color: #999;
+    }
+  }
+
+  .footer-map {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+
+    .map-container {
+      width: 600px;
+      height: 300px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+  }
+}

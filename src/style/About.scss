@@ -1,0 +1,93 @@
+.about {
+  padding: 4rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: #4a7c89;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    color: #4a7c89;
+  }
+
+  .highlight {
+    font-weight: bold;
+    color: #e67e22;
+    margin-top: 1.5rem;
+  }
+}
+
+.partners {
+  margin-top: 3rem;
+  text-align: center;
+
+  p {
+    font-weight: 600;
+    font-size: 30px;
+    margin-bottom: 1rem;
+  }
+
+  .partners-icons {
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+
+    svg {
+      color: #000;
+      transition: color 0.3s ease;
+      width: 150px;
+      height: 150px;
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+/* Hover boje za desktop */
+.booking-link svg:hover {
+  color: #0071c2;
+}
+.tripadvisor-link svg:hover {
+  color: #00af87;
+}
+.airbnb-link svg:hover {
+  color: #ff5a5f;
+}
+
+/* 📱 Mobile efekti */
+@media (max-width: 768px) {
+  .partners-icons {
+    flex-direction: column;
+    align-items: center;
+
+    svg {
+      width: 80px;
+      height: 80px;
+      transition: color 0.3s ease;
+      outline: none;
+    }
+
+    /* Kad je ikona u fokusu (tapnuta) — promijeni boju */
+    .booking-link svg:focus,
+    .booking-link svg:active {
+      color: #0071c2;
+    }
+    .tripadvisor-link svg:focus,
+    .tripadvisor-link svg:active {
+      color: #00af87;
+    }
+    .airbnb-link svg:focus,
+    .airbnb-link svg:active {
+      color: #ff5a5f;
+    }
+  }
+}
