@@ -3,6 +3,7 @@ import { NavLink } from "react-router-dom";
 import "../style/Nav.scss";
 import { TbBrandBooking } from "react-icons/tb";
 import { FaBed } from "react-icons/fa";
+import Logo from "../assets/ChatGPT Image Aug 24, 2025, 04_40_08 PM.png";
 
 const Nav = ({ isMobile }) => {
   const [screen, setScreen] = useState(0);
@@ -24,10 +25,7 @@ const Nav = ({ isMobile }) => {
     <nav className={`navbar ${screen > 100 ? "shrink" : ""}`}>
       <div className="logo">
         <NavLink to="/home">
-          <img
-            src="src/assets/ChatGPT Image Aug 24, 2025, 04_40_08 PM.png"
-            alt="SANDRA Logo"
-          />
+          <img src={Logo} alt="SANDRA Logo" />
         </NavLink>
       </div>
 

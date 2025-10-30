@@ -1,5 +1,5 @@
 .hero {
-  background-image: url("src/assets/pexels-fotios-photos-691858.jpg");
+  background-image: url("/public/images/pexels-fotios-photos-691858.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   height: 90vh;
