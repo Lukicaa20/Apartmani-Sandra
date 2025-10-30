@@ -2,6 +2,7 @@ import React from "react";
 import "../style/Hero.scss";
 
 const Hero = ({ weather }) => {
+  console.log(weather);
   let infoItems = weather
     ? [
         `🌡️ Temperature: ${weather.temperature}°C`,

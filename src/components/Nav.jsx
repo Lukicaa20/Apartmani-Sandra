@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 import "../style/Nav.scss";
 import { TbBrandBooking } from "react-icons/tb";
 import { FaBed } from "react-icons/fa";
-import Logo from "../assets/ChatGPT Image Aug 24, 2025, 04_40_08 PM.png";
+import Logo from "../assets/Logo.png";
 
 const Nav = ({ isMobile }) => {
   const [screen, setScreen] = useState(0);
