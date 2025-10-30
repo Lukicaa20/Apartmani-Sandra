@@ -64,3 +64,14 @@
     }
   }
 }
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column-reverse;
+  }
+
+  .map-container {
+    width: 300px !important;
+    height: 300px !important;
+  }
+}

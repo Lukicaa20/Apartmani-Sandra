@@ -18,7 +18,7 @@ import {
   FaChevronRight,
 } from "react-icons/fa";
 
-const Apartment = ({ title, description, pics }) => {
+const Apartment = ({ title, description, pics, isMobile }) => {
   const sliderRef = useRef(null);
 
   const NextArrow = ({ onClick }) => (
@@ -44,6 +44,10 @@ const Apartment = ({ title, description, pics }) => {
     prevArrow: <PrevArrow />,
   };
 
+  const finalSettings = isMobile
+    ? { ...settings, arrows: false }
+    : { ...settings, arrows: true };
+
   useEffect(() => {
     const timeout = setTimeout(() => {
       if (sliderRef.current) {
@@ -56,7 +60,7 @@ const Apartment = ({ title, description, pics }) => {
 
   return (
     <>
-      <Nav />
+      <Nav isMobile={isMobile} />
       <section className="apartment">
         <h1 className="apartment__title">{title}</h1>
         <p className="apartment__desc">{description}</p>
@@ -83,7 +87,7 @@ const Apartment = ({ title, description, pics }) => {
 
         {/* SLIDER */}
         <div className="apartment__slider">
-          <Slider ref={sliderRef} {...settings}>
+          <Slider ref={sliderRef} {...finalSettings}>
             {pics.map((src, i) => (
               <div className="slide" key={i}>
                 <img

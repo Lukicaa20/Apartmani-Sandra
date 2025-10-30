@@ -20,15 +20,6 @@ const Nav = ({ isMobile }) => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const toggleDropdown = () => {
-    setShowDropdown((prev) => !prev);
-    setActiveIcon(activeIcon === "bed" ? null : "bed");
-  };
-
-  const handleBookingClick = () => {
-    setActiveIcon("booking");
-  };
-
   return (
     <nav className={`navbar ${screen > 100 ? "shrink" : ""}`}>
       <div className="logo">
@@ -41,16 +32,18 @@ const Nav = ({ isMobile }) => {
       </div>
 
       <ul className="nav-links">
+        {/* Apartments */}
         <li className="dropdown">
           {isMobile ? (
             <>
               <button
-                className={`icon-btn `}
-                onClick={toggleDropdown}
+                className="icon-btn green"
+                onClick={() => setShowDropdown((prev) => !prev)}
                 aria-label="Apartments"
               >
                 <FaBed />
               </button>
+
               {showDropdown && (
                 <ul className="dropdown-menu open">
                   <li>
@@ -89,21 +82,21 @@ const Nav = ({ isMobile }) => {
           )}
         </li>
 
+        {/* Booking */}
         <li>
           {isMobile ? (
             <a
-              href="https://www.booking.com/hotel/hr/sandra-vir.hr.html"
+              href="https://www.booking.com/hotel/hr/sandra-vir.hr.html?label=..."
               target="_blank"
               rel="noopener noreferrer"
-              className={`icon-btn ${activeIcon === "booking" ? "active" : ""}`}
-              onClick={handleBookingClick}
+              className="icon-btn blue"
               aria-label="Book now"
             >
               <TbBrandBooking />
             </a>
           ) : (
             <a
-              href="https://www.booking.com/hotel/hr/sandra-vir.hr.html"
+              href="https://www.booking.com/hotel/hr/sandra-vir.hr.html?label=..."
               target="_blank"
               rel="noopener noreferrer"
               className="nav-btn"

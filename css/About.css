@@ -11,7 +11,7 @@
   color: #4a7c89;
 }
 .about p {
-  font-size: 1.1rem;
+  font-size: 15px;
   line-height: 1.8;
   margin-bottom: 1rem;
   color: #4a7c89;
@@ -64,13 +64,18 @@
   .partners-icons {
     flex-direction: column;
     align-items: center;
-    /* Kad je ikona u fokusu (tapnuta) — promijeni boju */
   }
-  .partners-icons svg {
-    width: 80px;
-    height: 80px;
-    transition: color 0.3s ease;
-    outline: none;
+  .partners-icons .booking-link svg {
+    width: 100px;
+    height: 100px;
+  }
+  .partners-icons .tripadvisor-link svg {
+    width: 100px;
+    height: 100px;
+  }
+  .partners-icons .airbnb-link svg {
+    width: 100px;
+    height: 100px;
   }
   .partners-icons .booking-link svg:focus,
   .partners-icons .booking-link svg:active {

@@ -48,6 +48,7 @@ function App() {
                   "Spacious one-bedroom apartment with a private terrace, perfect for couples or small families.The apartment features a fully equipped kitchen, air conditioning, free Wi-Fi, and a cozy living area. Guests can enjoy their own separate terrace ideal for morning coffee or evening relaxation. The interior is bright and modern, designed for comfort and functionality. Located in a peaceful area of the house, ensuring privacy and a relaxing stay."
                 }
                 pics={apartment1_pic}
+                isMobile={isMobile}
               />
             }
           />
@@ -60,6 +61,7 @@ function App() {
                   "Comfortable ground-floor apartment with a separate entrance and private terrace. Ideal for couples or small families seeking peace and privacy. The apartment includes a fully equipped kitchen, air conditioning, free Wi-Fi, and a spacious living room connected to the terrace. Its private entrance provides complete independence from other guests, making it a perfect choice for a quiet and relaxing stay."
                 }
                 pics={apartment2_pic}
+                isMobile={isMobile}
               />
             }
           />
@@ -72,6 +74,7 @@ function App() {
                   "Bright first-floor apartment with a stunning view of the sea and Mount Velebit. Perfect for couples who enjoy relaxing mornings with a view. The apartment offers a shared terrace, fully equipped kitchen, air conditioning, and free Wi-Fi. The interior combines simplicity and comfort, while large windows fill the space with natural light and offer beautiful scenery throughout the day."
                 }
                 pics={apartment3_pic}
+                isMobile={isMobile}
               />
             }
           />
@@ -84,6 +87,7 @@ function App() {
                   "Bright first-floor apartment with a stunning view of the sea and Mount Velebit. Perfect for couples who enjoy relaxing mornings with a view. The apartment offers a shared terrace, fully equipped kitchen, air conditioning, and free Wi-Fi. The interior combines simplicity and comfort, while large windows fill the space with natural light and offer beautiful scenery throughout the day."
                 }
                 pics={apartment4_pic}
+                isMobile={isMobile}
               />
             }
           />
