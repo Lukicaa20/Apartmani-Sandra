@@ -4,6 +4,7 @@ import {
   Routes,
   Route,
   Navigate,
+  HashRouter,
 } from "react-router-dom";
 import Home from "./pages/Home";
 import Apartment from "./pages/Apartment";
@@ -30,7 +31,7 @@ function App() {
 
   return (
     <LoadScript googleMapsApiKey="AIzaSyAbjgfr4tadUmBMlQjC1jV_pP7n-MzOgnk">
-      <Router>
+      <HashRouter>
         <Routes>
           <Route path="/" element={<Navigate to="/home" replace />} />
 
@@ -92,7 +93,7 @@ function App() {
             }
           />
         </Routes>
-      </Router>
+      </HashRouter>
     </LoadScript>
   );
 }
