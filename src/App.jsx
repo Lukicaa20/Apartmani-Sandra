@@ -1,18 +1,12 @@
 import { useEffect, useState } from "react";
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  Navigate,
-  HashRouter,
-} from "react-router-dom";
+import { Routes, Route, Navigate, HashRouter } from "react-router-dom";
 import Home from "./pages/Home";
 import Apartment from "./pages/Apartment";
 import { LoadScript } from "@react-google-maps/api";
-import { apartment1_pic } from "../public/apartment_1/apartment1.js";
-import { apartment2_pic } from "../public/apartment_2/apartment2.js";
-import { apartment3_pic } from "../public/apartment_3/apartment3.js";
-import { apartment4_pic } from "../public/apartment_4/apartment4.js";
+import { apartment1_pic } from "./data/apartment1.js";
+import { apartment2_pic } from "./data/apartment2.js";
+import { apartment3_pic } from "./data/apartment3.js";
+import { apartment4_pic } from "./data/apartment4.js";
 
 function App() {
   const [weather, setWeather] = useState(null);
